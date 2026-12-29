@@ -4,24 +4,24 @@ A simple WinForms desktop app for tracking walk-up IT requests (or anything else
 
 ## Features
 
-- **One-click counting** - Big button to add requests
-- **Keyboard shortcuts** - Press `Space` or `+` to add, `-` to undo
-- **Daily totals** - Automatically resets each day
-- **History** - Shows recent days' counts
-- **System tray** - Minimizes to tray, runs in background
-- **Always on top** - Stays visible while you work
-- **Persistent data** - Saves to `walkup_data.json` next to the exe
+- **One-click counting**: Big button to add requests
+- **Keyboard shortcuts**: Press `Space` or `+` to add, `-` to undo
+- **Daily totals**: Automatically resets each day
+- **History**: Shows recent days' counts
+- **System tray**: Minimizes to tray, runs in background
+- **Always on top**: Stays visible while you work
+- **Persistent data**: Saves to `walkup_data.json` next to the exe
 
 ## Build & Run
 
 ### Prerequisites
-- .NET 6.0 SDK or later (download from https://dotnet.microsoft.com/download)
+- .NET 9.0 SDK or later (download from https://dotnet.microsoft.com/download)
 
 ### Build from Command Line
 
 ```bash
 # Navigate to the project folder
-cd WalkUpCounter
+cd "Walkup Counter"
 
 # Build release version
 dotnet build -c Release
@@ -30,7 +30,7 @@ dotnet build -c Release
 dotnet run
 
 # Or find the exe at:
-# bin/Release/net6.0-windows/WalkUpCounter.exe
+# bin/Release/net9.0-windows/WalkUpCounter.exe
 ```
 
 ### Publish as Standalone EXE (no .NET install required on target machine)
@@ -40,7 +40,7 @@ dotnet run
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 
 # Find it at:
-# bin/Release/net6.0-windows/win-x64/publish/WalkUpCounter.exe
+# bin/Release/net9.0-windows/win-x64/publish/WalkUpCounter.exe
 ```
 
 ### Open in Visual Studio
